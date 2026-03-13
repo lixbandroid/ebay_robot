@@ -1,0 +1,10 @@
+.tabber {
+    max-width: 490PX;
+    width: 100vw;
+    max-height: 48px;
+    position: fixed;
+    left: 50%;
+    bottom: 0;
+    transform: translate(-50%, 0);
+    background: #fff;
+}
