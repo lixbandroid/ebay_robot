@@ -4,7 +4,7 @@ export const langData = [
         { label: 'English', value: 'en' },
         { label: '한국인', value: 'kr' },
         { label: 'やまと', value: 'jp' },
-        // { label: 'Español', value: 'es' },
+        { label: 'Español', value: 'es' },
         // { label: 'Polski', value: 'pl' },
         // { label: 'čeština', value: 'cs' },
         // { label: 'Dansk', value: 'da' },

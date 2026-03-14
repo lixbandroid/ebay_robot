@@ -33,6 +33,7 @@ export const es = {
     't23': 'Registro exitoso',
     't24': 'Por favor ingrese el código de área',
     't25': 'No más',
+    't26': 'servicio de atención al cliente',
     //inscribirse
     'l1': 'Idioma',
     'l2': 'Por favor ingrese su número de cuenta',
@@ -50,6 +51,7 @@ export const es = {
     'l14': 'Ya tengo una cuenta',
     'l15': 'Ir a iniciar sesión',
     'l16': 'Ingrese una contraseña de 6 a 16 dígitos',
+    'l17': 'número de cuenta',
 
     //ayuda
     'bz1': 'Ayuda',
@@ -129,6 +131,7 @@ export const es = {
     'yh2': 'Modificar',
     'yh3': 'configuración',
     'yh4': 'teléfono',
+    'yh5': '¿Estás seguro de que deseas cerrar sesión?',
     'yh6': 'Contraseña original',
     'yh7': 'Nueva contraseña',
     //Detalles
@@ -156,6 +159,8 @@ export const es = {
     'cz8': 'Cantidad de recarga',
     'cz9': 'Pagado',
     'cz10': 'no pagado',
+    'cz11': 'Monto de retiro',
+    'cz12': 'Canal de retiro',
     //área
     'qy1': 'código de área',
     //invitar
@@ -163,4 +168,20 @@ export const es = {
     'yq2': 'código de invitación',
     'yq3': 'Invita amigos y disfruta de grandes beneficios',
     'yq4': 'Ve e invita',
+
+    "pcs1": 'Por favor selecciona',
+    "pcs2": 'Mi tarjeta bancaria',
+    "pcs3": 'Por favor ingrese',
+    "pcs4": 'Número de tarjeta bancaria',
+    "pcs5": 'Nombre completo',
+    "pcs6": 'Banco',
+    "pcs7": 'Dirección de billetera',
+    "pcs8": 'Agregar tipo',
+    "pcs9": 'Tipo USDT',
+    "pcs10": 'Agregar canal de retiro',
+    "pcs11": 'Eliminar',
+    "pcs12": 'Recarga offline',
+    'pcs13': 'Frente del documento de identidad',
+    'pcs14': 'Reverso del documento de identidad'
+
 }
