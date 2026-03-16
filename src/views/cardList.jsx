@@ -80,7 +80,14 @@ export default function cardList() {
             >
             </ErrorBlock>}
 			{!cardList.length && <div style={{width: '90%', margin: '0 auto'}} onClick={() => { navigate('/AddCard') }}>
-                <Button  block color='primary' >
+                <Button  
+                    block 
+                    style={{
+                        '--adm-color-primary': 'var(--themeColor)',
+                        '--background-color': 'var(--themeColor)',
+                        color: '#fff'
+                    }}
+                >
                     {t('pcs10')}
                 </Button>
             </div>}

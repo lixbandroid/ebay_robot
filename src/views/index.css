@@ -17,7 +17,7 @@
     justify-content: space-between;
     align-items: center;
     padding: 0 10px;
-    background-color: #0071DC;
+    background-color: var(--themeColor);
     font-size: 15px;
     color: #fff;
 }
@@ -28,7 +28,7 @@
 }
 
 .home_earnings>p:first-child {
-    color: rgba(255, 255, 255, 0.80);
+    color: rgba(255, 255, 255, 0.8);
     font-size: 14px;
     font-weight: 500;
 }
@@ -129,7 +129,7 @@
 .sever {
     width: 100%;
     height: 100%;
-    background-image: url('/public/assets/index/bs3.svg');
+    background-image: url('/public/assets/index/bs3.png');
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;

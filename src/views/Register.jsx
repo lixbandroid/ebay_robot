@@ -104,7 +104,7 @@ export default function Register() {
             </div>
             <div className='from_Register'>
                 <div className='logo'>
-                    <img src="./assets/index/logo.svg" alt="" />
+                    <img src="./assets/index/logo.png" alt="" />
                 </div>
                 <div className='Register_from'>
                     <div className='input_from'>

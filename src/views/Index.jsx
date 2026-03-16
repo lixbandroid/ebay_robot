@@ -229,7 +229,7 @@ export default function Index() {
     return (
         <div className='index_all'>
             <div className='header'>
-                <img src="./assets/index/ebay2.svg" alt="" />
+                <img src="./assets/index/walmart_title.png" alt="" />
             </div>
             <div className="home_earnings">
                 <p>{t('s1')}</p>

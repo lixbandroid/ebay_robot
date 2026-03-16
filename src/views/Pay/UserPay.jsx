@@ -123,7 +123,7 @@ export default function UserPay() {
               }} clearable/>
             </Form.Item>
           </Form>
-          <Button className="pay-money" shape='default' block color='primary' onClick={submit}>
+          <Button className="pay-money" shape='default' block  style={{backgroundColor: 'var(--themeColor)', color: '#fff'}} onClick={submit}>
             {t('ty3')}
           </Button>
         </div>

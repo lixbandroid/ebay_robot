@@ -16,11 +16,16 @@ export default function About() {
                 <p>{t('s3')}</p>
             </div>
             <div className='about_box'>
-                <img src="./assets/about/1.png" ></img>
-				<img src="./assets/about/2.png" ></img>
-				<img src="./assets/about/3.png" ></img>
-				<img src="./assets/about/4.png" ></img>
-				<img src="./assets/about/6.png" ></img>
+                <img src="./assets/about/about9.png" alt="About 1" />
+				<img src="./assets/about/about10.png" alt="About 2" />
+				<img src="./assets/about/about1.png" alt="About 3" />
+				<img src="./assets/about/about2.png" alt="About 4" />
+				<img src="./assets/about/about3.png" alt="About 6" />
+                <img src="./assets/about/about4.png" alt="About 7" />
+                <img src="./assets/about/about5.png" alt="About 8" />
+                <img src="./assets/about/about6.png" alt="About 9" />
+                <img src="./assets/about/about7.png" alt="About 10" />
+                <img src="./assets/about/about8.png" alt="About 11" />
             </div>
         </div>
     )

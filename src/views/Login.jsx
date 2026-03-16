@@ -66,7 +66,7 @@ export default function Login() {
             </div>
             <div className='from_login'>
                 <div className='logo'>
-                    <img src="./assets/index/logo.svg" alt="" />
+                    <img src="./assets/index/logo.png" alt="" />
                 </div>
                 <div className='login_from'>
                     <div className='input_from'>

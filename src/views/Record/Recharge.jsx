@@ -61,14 +61,21 @@ export default function Recharge() {
         </div>
         <p>{t('g7')}</p>
       </div>
-      <Tabs defaultActiveKey='2' onChange={key=>{
-        const arr = {
-          1: '/Funds',
-          2: '/Recharge',
-          3: '/Withdraws'
-        }
-        navigate(arr[key])
-      }}>
+      <Tabs 
+        defaultActiveKey='2' 
+        onChange={key=>{
+          const arr = {
+            1: '/Funds',
+            2: '/Recharge',
+            3: '/Withdraws'
+          }
+          navigate(arr[key])
+        }}
+        style={{
+          '--active-title-color': 'var(--themeColor)',
+          '--active-line-color': 'var(--themeColor)'
+        }}
+      >
         <Tabs.Tab title={t('g8')} key='2' />
         <Tabs.Tab title={t('g9')} key='3' />
       </Tabs>

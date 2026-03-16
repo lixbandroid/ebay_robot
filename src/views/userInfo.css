@@ -20,11 +20,11 @@
 }
 
 .userInfo input {
-    border: 1px solid rgba(217, 217, 217, 1);
+    border: 1px solid #D9D9D9;
     width: 100%;
     height: 31px;
     border-radius: 5px;
-    background-color: rgba(242, 242, 242, 1);
+    background-color: #F2F2F2;
     margin: 8px 0;
     padding: 0 5px;
 }
@@ -41,7 +41,7 @@
 }
 
 .info_from_title>p:last-child {
-    color: rgb(0, 113, 220);
+    color: var(--themeColor);
 }
 
 .userInfo_window {
@@ -80,7 +80,7 @@
 .pop_button>p:first-child {
     width: 40%;
     height: 40px;
-    background-color: #0071DC;
+    background-color: var(--themeColor);
     color: #fff;
     display: flex;
     justify-content: center;

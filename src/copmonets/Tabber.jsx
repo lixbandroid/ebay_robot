@@ -75,7 +75,14 @@ export default function Nav() {
     return (
         <div style={{height: '50px'}}>
         <div className='tabber'>
-            <TabBar activeKey={localStorage.getItem('tabber')} onChange={(event) => { jumpPage(event) }}>
+            <TabBar 
+                activeKey={localStorage.getItem('tabber')} 
+                onChange={(event) => { jumpPage(event) }}
+                style={{
+                    '--active-color': 'var(--themeColor)',
+                    '--adm-color-primary': 'var(--themeColor)'
+                }}
+            >
                 {tabs.map(item => (
                     <TabBar.Item key={item.key} icon={item.icon} title={item.title} />
                 ))}

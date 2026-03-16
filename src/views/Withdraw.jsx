@@ -160,7 +160,7 @@ export default function Withdraw() {
                         <Input placeholder={t("mx11")} clearable/>
                     </Form.Item>
                     <Form.Item >
-                        <div className="" style={{textAlign: 'right', fontSize: 14, marginTop: -4}}>{t('mx9')}: <span style={{color:"#0071dc"}}>{orderMoney}</span></div>
+                        <div className="" style={{textAlign: 'right', fontSize: 14, marginTop: -4}}>{t('mx9')}: <span style={{color:"var(--themeColor)"}}>{orderMoney}</span></div>
                     </Form.Item>
 
                     <Form.Item label={t('cz12')}  name="bk_id" required={false}
@@ -187,7 +187,7 @@ export default function Withdraw() {
                     </Form.Item>
 
                     <Form.Item>
-                        <Button className="pay-money" type='submit' block color='primary' >
+                        <Button className="pay-money" type='submit' block style={{backgroundColor: 'var(--themeColor)', color: '#fff'}} >
                             {t('ty3')}
                         </Button>
                     </Form.Item>

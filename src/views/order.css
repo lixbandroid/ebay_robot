@@ -9,14 +9,14 @@
     display: flex;
     align-items: center;
     justify-content: space-around;
-    color: rgba(36, 47, 61, 1);
+    color: #242F3D;
     margin: 10px 0;
 }
 
 .order_complete {
     width: 46%;
     height: 41px;
-    background-color: #0071DC;
+    background-color: var(--themeColor);
     border-radius: 10px;
     display: flex;
     justify-content: center;
@@ -85,7 +85,7 @@
 
 .list_texts>p:first-child {
     font-size: 12px;
-    color: rgba(55, 71, 90, 1);
+    color: #37475A;
     overflow: hidden;
     text-overflow: ellipsis;
     -webkit-line-clamp: 4;
@@ -98,13 +98,13 @@
     justify-content: space-between;
     align-items: center;
     margin: 3% 0;
-    color: rgba(35, 47, 62, 1);
+    color: #232F3E;
     font-size: 17px;
     font-weight: 600;
 }
 
 .list_texts>div>p:last-child {
-    color: rgba(3, 74, 255, 1);
+    color: #034AFF;
     font-size: 12px;
 }
 
@@ -147,7 +147,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: #0071DC;
+    background-color: var(--themeColor);
     color: #fff;
     padding: 8px;
     border-radius: 8px;

@@ -53,14 +53,21 @@ export default function Withdraws() {
         </div>
         <p>{t('g7')}</p>
       </div>
-      <Tabs defaultActiveKey='3' onChange={key=>{
-        const arr = {
-          1: '/Funds',
-          2: '/Recharge',
-          3: '/Withdraws'
-        }
-        navigate(arr[key])
-      }}>
+      <Tabs 
+        defaultActiveKey='3' 
+        onChange={key=>{
+          const arr = {
+            1: '/Funds',
+            2: '/Recharge',
+            3: '/Withdraws'
+          }
+          navigate(arr[key])
+        }}
+        style={{
+          '--active-title-color': 'var(--themeColor)',
+          '--active-line-color': 'var(--themeColor)'
+        }}
+      >
         <Tabs.Tab title={t('g8')} key='2' />
         <Tabs.Tab title={t('g9')} key='3' />
       </Tabs>

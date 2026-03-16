@@ -29,7 +29,7 @@
     font-size: 15px;
     color: #fff;
     border-radius: 8px;
-    background-color: #0071DC;
+    background-color: var(--themeColor);
 }
 
 .input_area input {

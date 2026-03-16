@@ -5,7 +5,7 @@
     margin: 3% 5%;
     word-break: break-all;
     color: #303134;
-    font-size: 14px
+    font-size: 14px;
 }
 
 .about_box img {
@@ -17,12 +17,12 @@
 
 .about_box p {
     margin: 10px 0;
-    overflow: hidden
+    overflow: hidden;
 }
 
 .about_box a {
     color: #02b2d6;
     width: 100%;
     display: block;
-    white-space: pre-wrap
+    white-space: pre-wrap;
 }
